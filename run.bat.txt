@@ -1,0 +1,2 @@
+cd C:\Myworkspace\Videogames
+mvn clean install
